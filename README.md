@@ -1,6 +1,6 @@
 # smechos-issues
 
-Bug tracker and feature request tracker for **SmechOS**.
+Bug tracker and feature request tracker for **Smech Labs**.
 
 ## SmechOS is independent
 
@@ -12,7 +12,7 @@ any other distribution, and it is not affiliated with, endorsed by, or
 sponsored by any of those projects or their vendors.
 
 This repository exists **only** to track bug reports and feature requests for
-SmechOS. There is no code, no build tooling, and no documentation here beyond
+Smech Labs. There is no code, no build tooling, and no documentation here beyond
 this README.
 
 ## Where everything else lives
@@ -21,8 +21,7 @@ this README.
 - Binary packages: [Smech-Labs/spk-repo-gun](https://gerrithub.io/) (GerritHub)
 - Build-reference rootfs export: [Smech-Labs/smechdeploy-build-reference](https://github.com/Smech-Labs/smechdeploy-build-reference)
 - Documentation: [docs.smech.xyz](https://docs.smech.xyz)
-- Downloads: [os.smech.xyz](https://os.smech.xyz)
-- Mailing list (SLML): `smechlabs@googlegroups.com` — open, public conversation archive; subscribe for development discussion and release announcements
+- Downloads: [os.smechlabs.org](https://os.smechlabs.org)
 
 ## Reporting a bug or requesting a feature
 
